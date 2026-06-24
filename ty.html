@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Angel & Thiago ❤️</title>
+
+<style>
+body{
+    font-family:Arial;
+    background:#111;
+    color:white;
+    max-width:600px;
+    margin:auto;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+}
+
+#mensagens{
+    background:#222;
+    padding:10px;
+    border-radius:10px;
+    min-height:300px;
+    margin-bottom:10px;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin-bottom:10px;
+}
+
+button{
+    width:100%;
+    padding:10px;
+}
+</style>
+</head>
+<body>
+
+<h1>❤️ Angel & Thiago ❤️</h1>
+
+<div id="mensagens"></div>
+
+<input id="nome" placeholder="Seu nome">
+<input id="texto" placeholder="Digite sua mensagem">
+
+<button onclick="enviar()">Enviar</button>
+
+<script>
+function enviar(){
+
+let nome = document.getElementById("nome").value;
+let texto = document.getElementById("texto").value;
+
+if(nome=="" || texto=="") return;
+
+let msg = document.createElement("p");
+
+msg.innerHTML = "<b>"+nome+":</b> "+texto;
+
+document.getElementById("mensagens").appendChild(msg);
+
+document.getElementById("texto").value="";
+}
+</script>
+
+</body>
+</html>
